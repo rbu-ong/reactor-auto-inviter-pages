@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Reactor Auto Inviter</title>
+<link rel="icon" href="icon-128.png">
+<style>
+  :root { --bg:#0f1117; --surface:#1a1d27; --text:#e8eaf6; --muted:#8b90b0; --accent:#6c63ff; --border:rgba(255,255,255,.1); }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.7 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; }
+  header { border-bottom:1px solid var(--border); background:var(--surface); }
+  header div { max-width:760px; margin:0 auto; padding:16px 24px; display:flex; align-items:center; gap:12px; }
+  header img { width:32px; height:32px; border-radius:8px; } header a { color:var(--text); font-weight:700; text-decoration:none; }
+  main { max-width:760px; margin:0 auto; padding:32px 24px 80px; }
+  h1 { font-size:32px; letter-spacing:-.5px; margin:0 0 4px; } h2 { font-size:21px; margin:36px 0 8px; }
+  p, li { color:#c9cbe6; } em { color:var(--muted); }
+  a { color:var(--accent); } code { background:var(--surface); padding:2px 6px; border-radius:4px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--border); margin:32px 0; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:24px; border-top:1px solid var(--border); }
+</style>
+</head>
+<body>
+<header><div><img src="icon-128.png" alt=""><a href="./">Reactor Auto Inviter</a></div></header>
+<main>
+<h1>Reactor Auto Inviter — Privacy Policy</h1>
+<p><em>Last updated: December 2026</em></p>
+<p>Reactor Auto Inviter is a Chrome/Firefox extension that automates inviting people who reacted to your own post to like your Page. This policy explains what data the extension handles and where it goes. The short version: <strong>everything stays on your device except a license key check, and we never read or transmit the reaction list's contents.</strong></p>
+
+<h2>Data stored on your device</h2>
+<p>Everything below stays in your browser's local storage on your own computer and is never sent to us:</p>
+<ul>
+<li><strong>License state</strong> — if you activate a paid upgrade: your license key, the license ID and machine ID returned by our licensing provider, and whether activation succeeded.</li>
+<li><strong>Device fingerprint</strong> — a random identifier generated on first use (not tied to your identity in any way) used only to tell devices apart for the 2-device activation limit.</li>
+<li><strong>Daily usage count</strong> — how many invites you've sent today and the date, used only to enforce the free 50/day limit.</li>
+<li><strong>In-progress run state</strong> — your target invite count and current progress, so the popup can resume correctly if you close and reopen it mid-run.</li>
+</ul>
+<p>You can remove all of this at any time by clicking <strong>Clear Data</strong> in the extension, or by uninstalling it.</p>
+
+<h2>Data sent to third parties</h2>
+<p><strong>Keygen (licensing).</strong> When you activate, validate, or deactivate a paid license, your license key and the random device fingerprint described above are sent directly from your browser to Keygen's license API to check that the key is valid and enforce the device limit. We do not operate a server in between — this call goes straight from your browser to Keygen.</p>
+<p><strong>PayPal (payment).</strong> Clicking the Upgrade button opens PayPal's own checkout page in a new tab. The extension itself never sees, collects, or transmits any payment or card information — that is handled entirely by PayPal under <a href="https://www.paypal.com/myaccount/privacy/privacyhub" target="_blank">their privacy policy</a>. After payment, your license key is emailed to the PayPal email address you paid with.</p>
+
+<h2>What the extension reads, but never sends anywhere</h2>
+<p>To do its job, the extension reads the open reaction list on the page you're viewing, to find each person's row and click the native "Invite" button. This happens entirely inside your browser — no names, profile links, or any other content from that list is ever collected, logged, stored, or transmitted by the extension.</p>
+
+<h2>What we do not do</h2>
+<ul>
+<li>We do not collect your name, email address, or any personally identifiable information.</li>
+<li>We do not track your browsing history or the other websites you visit.</li>
+<li>We do not use analytics or tracking scripts.</li>
+<li>We do not sell or share your data with advertisers.</li>
+<li>We do not use or transfer any data for purposes unrelated to the extension's single purpose.</li>
+</ul>
+
+<h2>Permissions</h2>
+<p>The extension requests <code>storage</code> (to save the settings and license state described above, locally), <code>activeTab</code> (to message the content script on the tab you're currently viewing), and <code>scripting</code> (to inject that content script on demand if it isn't already loaded). It requests no host/site-access permissions and does not run in the background on pages you haven't opened.</p>
+
+<h2>Children's privacy</h2>
+<p>The extension is not directed at children under the age of 13 and we do not knowingly collect information from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the "Last updated" date above will be revised.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:justmakeitforfun@gmail.com">justmakeitforfun@gmail.com</a></p>
+
+<hr>
+<p><em>Reactor Auto Inviter is an independent, unofficial tool and is not affiliated with, endorsed by, or sponsored by any social media platform.</em></p>
+</main>
+<footer>Reactor Auto Inviter · <a href="./">Home</a></footer>
+</body>
+</html>
